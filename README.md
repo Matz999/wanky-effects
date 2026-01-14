@@ -13,9 +13,13 @@ Quick start
 4. Click "Apply" to generate the effect.
 5. Click "Save Snapshot" to download the resulting image as `snapshot.png`.
 
+<img width="945" height="412" alt="screenmd" src="https://github.com/user-attachments/assets/dd5194aa-b947-41e8-83cd-0cd6af120cba" />
+
+
 Notes
 - Large images and small pixel sizes increase processing time and may be slow in the browser.
 - To iterate, save a snapshot and re-open it (or run multiple effects sequentially).
 
 License
 Use freely for personal or educational projects.
+
